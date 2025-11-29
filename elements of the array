@@ -1,0 +1,16 @@
+#include <iostream>
+using namespace std;
+int main(){
+	int n;
+	cout << "enter the number of elements: ";
+	cin >> n;
+	int arr[n]
+	int sum = 0;
+	cout << " enter the number of elements:\n";
+	for( int i = 0; i < n; i++) {
+		cin >> arr[i];
+		sum = arr[i];
+	}
+	cout << "the sum of the array elements is: " << sum << end1;
+	return 0;
+}
